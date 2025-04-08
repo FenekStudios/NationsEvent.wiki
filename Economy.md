@@ -2,7 +2,7 @@ Economy system can be toggled in the plugin config. This allows each player to h
 
 <br>
 
-## ECONOMY FEATURES:
+## Economy Features
 - Custom money color and symbol.
 - Debt system - Players can have negative balance.
 - Tax system - Logs all revenue and transaction to later calculate due taxes.
@@ -11,7 +11,7 @@ Economy system can be toggled in the plugin config. This allows each player to h
 
 <br>
 
-## ECONOMY COMMANDS:
+## Economy Commands
 - `/economy [set/reset/give/take] <player> <amount>` : For admins to manage a player's balance.
 - `/balance <player>` : Check your own or other player's balance.
 - `/pay <player> <amount>` : Send money to other players.
@@ -21,7 +21,7 @@ Economy system can be toggled in the plugin config. This allows each player to h
 
 <br>
 
-## TAX RECORDS BOOK:
+## Tax Records Book
 
 This book is given to all players when the `/tax collect` command is ran.
 Players can read the info in this book to know how much tax they are due.
@@ -32,7 +32,7 @@ Players can read the info in this book to know how much tax they are due.
   <img src="https://github.com/user-attachments/assets/25dfe81a-ad2b-434b-9660-ba1de5d96489" width="250"/>
 </div>
 
-## TAX LOGGING
+## Tax Logging
 
 Taxes payouts will be automatically logged to the economy log files but also can be logged in a Discord channel using Webhook.
 
