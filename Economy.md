@@ -23,6 +23,9 @@ Economy system can be toggled in the plugin config. This allows each player to h
 
 **TAX RECORDS BOOK:**
 
+This book is given to all players when the `/tax collect` command is ran.
+Players can read the info in this book to know how much tax they are due.
+
 <div align="left">
   <img src="https://github.com/user-attachments/assets/9eb48a9c-ce8a-4b19-b2ba-472c1820c150" width="250"/>
   <img src="https://github.com/user-attachments/assets/1ea15830-c0d8-47b8-a9da-0971b7bd00bd" width="250"/>
