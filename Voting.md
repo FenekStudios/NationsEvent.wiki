@@ -2,7 +2,7 @@ The voting system allows players to cast votes for other players, the admins the
 
 <br>
 
- **VOTING COMMANDS:**
+ **Voting Commands**
 - `/vote <player>` : Allow players to vote for another player.
 - `/topvotes` : Display top player votes.
 - `/clearvotes` : Clear all player votes.
