@@ -32,6 +32,8 @@ Players can read the info in this book to know how much tax they are due.
   <img src="https://github.com/user-attachments/assets/25dfe81a-ad2b-434b-9660-ba1de5d96489" width="250"/>
 </div>
 
+<br>
+
 ## Tax Logging
 
 Taxes payouts will be automatically logged to the economy log files but also can be logged in a Discord channel using Webhook.
