@@ -18,6 +18,7 @@ Economy system can be toggled in the plugin config. This allows each player to h
 - `/rollmoney ...` : For admins to roll random amount of money to all players.
 - `/tax [calculate/collect]` : For admins to start tax collection.
 - `/taxpay <amout>` : Pay due taxes, when taxes are being collected.
+- `/balancefile <player>` : Display the YML balance file of a player (debug).
 
 <br>
 
