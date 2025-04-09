@@ -19,6 +19,7 @@ Economy system can be toggled in the plugin config. This allows each player to h
 - `/tax [calculate/collect]` : For admins to start tax collection.
 - `/taxpay <amout>` : Pay due taxes, when taxes are being collected.
 - `/balancefile <player>` : Display the YML balance file of a player (debug).
+- `/balancetop [all/10/50/...]` : Display the players with the most money.
 
 <br>
 
