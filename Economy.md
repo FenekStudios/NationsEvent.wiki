@@ -20,6 +20,7 @@ Economy system can be toggled in the plugin config. This allows each player to h
 - `/taxpay <amout>` : Pay due taxes, when taxes are being collected.
 - `/balancefile <player>` : Display the YML balance file of a player (debug).
 - `/balancetop [all/10/50/...]` : Display the players with the most money.
+- `/spawntraderentity` : Spawns a villager players can use to sell economy items.
 
 <br>
 
