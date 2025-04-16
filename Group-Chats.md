@@ -42,7 +42,7 @@ Feature can be toggled in the config.
 - Player group chat are saved across server restarts in `player_group_chats.yml`.
 - Staff can manage player group chats. `❌ NOT AVAILIBLE YET`
 - Staff can spy on player group chats. `❌ NOT AVAILIBLE YET`
-- Player group chats messages are logged in log files. `❌ NOT AVAILIBLE YET`
+- Player group chats messages are logged in log files.
 
 ## Commands
 - `/groupchat [create/delete/invite/join/kick/leave/list/setowner/chat]` : Manage and interact with group chat
