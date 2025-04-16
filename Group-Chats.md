@@ -45,7 +45,7 @@ Feature can be toggled in the config.
 - Player group chats messages are logged in log files. `❌ NOT AVAILIBLE YET`
 
 ## Commands
-- `/groupchat [create/delete/invite/join/kick/leave/list/chat]` : Manage and interact with group chat
+- `/groupchat [create/delete/invite/join/kick/leave/list/setowner/chat]` : Manage and interact with group chat
 - `/groupchat <message>` : Send a message in group chat
 - `/admingroupchat` : `❌ NOT AVAILIBLE YET`
 
