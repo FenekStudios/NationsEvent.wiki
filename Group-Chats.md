@@ -45,8 +45,8 @@ Feature can be toggled in the config.
 - Player group chats messages are logged in log files.
 
 ## Commands
-- `/groupchat [create/delete/invite/...]` : Manage and interact with group chat
-- `/groupchat <message>` : Send a message in group chat
+- `/groupchat [create/delete/invite/...]` : Manage and interact with group chat.
+- `/groupchat <message>` : Send a message in group chat.
 - `/admingroupchat` : `❌ NOT AVAILIBLE YET`
 
 <br>
