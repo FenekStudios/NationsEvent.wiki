@@ -1,3 +1,11 @@
+The plugin has two types of group chats:
+- `Group Chats` : Set in the plugin code directly and can not be modified while the server is running and are permission based.
+- `Player Group Chats` : Dynamic group chats, players can create them using commands and invite other players.
+
+<br>
+
+# Group Chats
+
 Custom group chats creation based on permissions.
 
 The group chat are edited and created in the `GroupChats.kt` enum class:
@@ -22,3 +30,19 @@ STAFF_CHAT (
 - **Permission Send:** This is the perm needed to send a message in that GC.
 - **Permission View:** This is the perm needed to view messages in that GC. _(Send/Staff perm can also view)_
 - **Commands:** This is a list of commands that can be used to message in the GC. _(Exemple: `/staffchat <message>`)_
+
+<br>
+
+# Player Group Chats
+
+Player group chats are dynamic and can be created by players in game if the feature is enabled in the config.
+
+Group chat are saved across server restarts inside the `player_group_chats.yml` file
+
+## Commands
+- `/groupchat [create/delete/invite/join/kick/leave/list/chat]` : Manage and interact with group chat
+- `/groupchat <message>` : Send a message in group chat
+- `/admingroupchat` : ❌ NOT AVAILIBLE YET
+
+<br>
+
