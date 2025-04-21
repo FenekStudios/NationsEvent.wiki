@@ -39,15 +39,15 @@ Feature can be toggled in the config.
 
 ## Features
 - Player group chats are dynamic and can be created by players in game.
-- Player group chat are saved across server restarts in `player_group_chats.yml`.
-- Staff can manage player group chats. `❌ NOT AVAILIBLE YET`
-- Staff can spy on player group chats. `❌ NOT AVAILIBLE YET`
+- Player group chat are saved across server restarts in `player_group_chats.json`.
+- Staff can manage player group chats.
+- Staff can spy on player group chats.
 - Player group chats messages are logged in log files.
 
 ## Commands
+- `/gc <message>` : Send a message in group chat.
 - `/groupchat [create/delete/invite/...]` : Manage and interact with group chat.
-- `/groupchat <message>` : Send a message in group chat.
-- `/admingroupchat` : `❌ NOT AVAILIBLE YET`
+- `/admingroupchat` [add/remove/spy/...] : Admin command to manage group chats.
 
 <br>
 
