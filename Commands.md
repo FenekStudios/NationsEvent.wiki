@@ -1,5 +1,6 @@
 Those are all the commands available in the plugin.
 
+- `/nationseventtest <test>` : Command used for testing in development.
 - `/joinvc <player>` : Prompt the player to join VC on Discord to be interviewed.
 - `/joinstage` : Prompt all players to join the stage channel on Discord.
 - `/announcesession <number>` : Announce the start of the session and its number to everyone.
@@ -7,7 +8,7 @@ Those are all the commands available in the plugin.
 - `/pvptoggle` : Enable/Disable PVP on the server.
 - `/pvpalerts` : If toggled will alert staff when players are fighting.
 - `/voicechatperms` : Enable/Disable simple voice chat permission on the server.
-- `/bypassviewdistance` : Allows to bypass the default server max viewdistance.
+- `/bypassviewdistance` : Allows to bypass the default server max view distance.
 - `/playerscale <player> <float>` : Allows to change the scale of a player (scale attribute).
 - `/playerscalerestall` : Reset the scale of all players online to default.
 - `/needadmin [list/remove]` : Allows players to notify admins that they need assistance.
