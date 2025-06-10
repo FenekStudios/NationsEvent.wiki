@@ -8,6 +8,7 @@ Those are all the commands available in the plugin.
 - `/pvptoggle` : Enable/Disable PVP on the server.
 - `/pvpalerts` : If toggled will alert staff when players are fighting.
 - `/voicechatperms` : Enable/Disable simple voice chat permission on the server.
+- `/groupvoicechatperm <grouo> [on/off]` : Enable/Disable simple voice chat permission for luckperms group.
 - `/bypassviewdistance` : Allows to bypass the default server max view distance.
 - `/playerscale <player> <float>` : Allows to change the scale of a player (scale attribute).
 - `/playerscalerestall` : Reset the scale of all players online to default.
