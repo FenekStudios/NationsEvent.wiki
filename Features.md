@@ -2,12 +2,12 @@ All features of the event plugin, can be toggled and customized from the `config
 
 <br>
 
-# Death Ban
+# `Death Ban`
 When enabled players will be banned on death.
 
 <br>
 
-# Event IGNs
+# `Event IGNs`
 When enabled all IGNs of players who join the server during the event will be saved in a text file.
 
 (Used for giving credits to all participants of events in the video)
