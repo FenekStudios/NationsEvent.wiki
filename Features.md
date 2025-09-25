@@ -8,4 +8,8 @@ When enabled players will be banned on death.
 <br>
 
 # Event IGNs
-When enabled all 
+When enabled all IGNs of players who join the server during the event will be saved in a text file.
+
+(Used for giving credits to all participants of events in the video)
+
+<br> 
