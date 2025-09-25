@@ -1,5 +1,5 @@
 The plugin has two types of group chats:
-- `Group Chats` : Set in the plugin code directly and can not be modified while the server is running and are permission based.
+- `Group Chats` : Hard coded groups and can not be modified while the server is running (permission based).
 - `Player Group Chats` : Dynamic group chats, players can create them using commands and invite other players.
 
 <br>
