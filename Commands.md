@@ -15,6 +15,7 @@ List of all commands of the plugin:
 - `/randomplayertp <world>` : Teleport to a random player.
 - `/pvptoggle [silent]` : Toggle PVP on the server.
 - `/freezeall` : Freeze all players on the server.
+- `/globalchat [on/off]` : Enable/Disable global chat.
 
 <br>
 
