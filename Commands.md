@@ -21,6 +21,7 @@ List of all commands of the plugin:
 
 ### Others
 - `/smite <player/@a> [power]` : The power of lightning at your finger tips.
+- `/hidestaff` : Hides all staff player for you (vanish them).
 <br>
 
 ### Player Scale
