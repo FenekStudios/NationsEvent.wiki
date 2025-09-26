@@ -34,3 +34,9 @@ List of all commands of the plugin:
 - `/admingroupchat`
 
 <br>
+
+### Voice Chat
+- `/voicechatperms [on/off]` : Enable/Disable voice chat.
+- `/groupvoicechatperms <group*> [on/off]` : Enable/Disable specific LuckPerms group voice chat.
+
+<br>
