@@ -18,6 +18,10 @@ List of all commands of the plugin:
 
 <br>
 
+### Others
+- `/smite <player/@a> [power]` : The power of lightning at your finger tips.
+<br>
+
 ### Player Scale
 - `/playerscale <player*> [scale]` : Change scale of a player.
 - `/playerscalerestall [CONFIRM]` : Reset scale of all players online to default.
