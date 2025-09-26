@@ -6,6 +6,7 @@ List of all commands of the plugin:
 - `/announcesession` : Announce the session number and start session.
 - `/joinstage` : Broadcast to all players to join Discord stage channel.
 - `/joinvc <player*>` : Tell a player to join Discord waiting for staff VC.
+- `/permanentmessage <message*>` : Display a message in all the players action bar.
 
 <br>
 
