@@ -22,6 +22,15 @@ List of all commands of the plugin:
 ### Others
 - `/smite <player/@a> [power]` : The power of lightning at your finger tips.
 - `/hidestaff` : Hides all staff player for you (vanish them).
+
+<br>
+
+### Player Assistance
+- `/needsatff <reason*>` : Request staff assistance.
+- `/needsatffmanage [...]` : Manager staff assistance requests.
+- `/needrecord` : Request record request.
+- `/needrecordmanage [...]` : Manager record requests.
+
 <br>
 
 ### Player Scale
