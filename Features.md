@@ -14,7 +14,7 @@ When enabled all IGNs of players who join the server during the event will be sa
 
 <br> 
 
-# `Worlds Time Sync`
-When enabled syncs the daytime of a list of worlds to a master world.
+# `Worlds Sync`
+When enabled syncs multiple worlds settings together like: time, weather, game rules, difficulty.
 
 <br> 
