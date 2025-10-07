@@ -31,6 +31,8 @@ Protect farm by disabling trembling.
 
 <br>
 
+# `Disable Join Leave Messages`
+Disable join and leave chat messages.
 
-
+<br>
 
