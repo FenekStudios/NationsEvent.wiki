@@ -45,6 +45,11 @@ List of all commands of the plugin:
 
 <br>
 
+### Teleport
+- `/teleportback` : Teleport back to your last location.
+- `/teleporthere` : Teleport a player to you.
+<br>
+
 ### Voice Chat
 - `/voicechatperms [on/off]` : Enable/Disable voice chat.
 - `/groupvoicechatperms <group*> [on/off]` : Enable/Disable specific LuckPerms group voice chat.
