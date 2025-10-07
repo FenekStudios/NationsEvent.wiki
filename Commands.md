@@ -48,6 +48,7 @@ List of all commands of the plugin:
 ### Teleport
 - `/teleportback` : Teleport back to your last location.
 - `/teleporthere` : Teleport a player to you.
+
 <br>
 
 ### Voice Chat
