@@ -12,7 +12,6 @@ List of all commands of the plugin:
 
 ### Management
 - `/sessiontime` : Output session time, how long since session started.
-- `/randomplayertp <world>` : Teleport to a random player.
 - `/pvptoggle [silent]` : Toggle PVP on the server.
 - `/freezeall` : Freeze all players on the server.
 - `/globalchat [on/off]` : Enable/Disable global chat.
@@ -51,6 +50,7 @@ List of all commands of the plugin:
 - `/teleportjump` : Teleport where you are looking.
 - `/teleportplayer <player*> <player>` : Teleport to an to an other player or player to player.
 - `/teleportposition <x*> <y*> <z*> <player>` : Teleport to position or player to position.
+- `/teleportrandomplayer <world>` : Teleport to a random player.
 
 <br>
 
