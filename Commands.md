@@ -46,6 +46,7 @@ List of all commands of the plugin:
 
 ### Teleport
 - `/teleportback <player>` : Teleport back to your last location.
+- `/teleportdeath <player>` : Teleport to a player's death location.
 - `/teleporthere <player*>` : Teleport a player to you.
 - `/teleportjump` : Teleport where you are looking.
 - `/teleportplayer <player*> <player>` : Teleport to an to an other player or player to player.
